@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --color-felt: #0f4028;
+  --color-felt-deep: #072214;
+  --color-baize: #145a36;
+  --color-baize-bright: #1e8449;
+  --color-ivory: #fbf8f0;
+  --color-ink: #12100e;
+  --color-gold: #f39c12;
+  --color-gold-light: #f7dc6f;
+  --color-brass: #d4ac0d;
+  --color-crimson: #c0392b;
+  --color-muted: #a3c1ad;
+  --color-line: #1e5638;
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  html {
+    color-scheme: dark;
+  }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background: radial-gradient(circle at 50% 10%, #0d3822 0%, #04140c 100%);
+    color: var(--color-ivory);
+    font-family: var(--font-sans);
+  }
+  button {
+    font: inherit;
+  }
+}
+
+.felt-oval {
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(35, 140, 84, 0.55) 0%, rgba(18, 90, 52, 0.95) 52%, #082d1a 100%);
+  box-shadow:
+    inset 0 0 70px rgba(0, 0, 0, 0.65),
+    0 24px 50px -16px rgba(0, 0, 0, 0.9);
+}
+
+.mahogany-rail {
+  background: linear-gradient(135deg, #3d1c0b 0%, #261106 50%, #190a03 100%);
+  border: 3px solid #d4ac0d;
+  box-shadow:
+    inset 0 1px 2px rgba(255, 224, 180, 0.25),
+    inset 0 -3px 8px rgba(0, 0, 0, 0.8),
+    0 22px 48px -16px rgba(0, 0, 0, 0.85);
+}
+
+.card-stock {
+  background: linear-gradient(160deg, #ffffff 0%, #faf6ec 68%, #f1ead9 100%);
+  box-shadow:
+    0 8px 18px -6px rgba(0, 0, 0, 0.58),
+    0 2px 5px rgba(0, 0, 0, 0.35),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.9);
+}
+
+.card-back-lattice {
+  background-color: #800020;
+  background-image:
+    repeating-linear-gradient(45deg, rgba(212, 172, 13, 0.25) 0 2px, transparent 2px 9px),
+    repeating-linear-gradient(-45deg, rgba(212, 172, 13, 0.25) 0 2px, transparent 2px 9px);
+}
+
+.uno-card-shadow {
+  box-shadow:
+    0 10px 20px -6px rgba(0, 0, 0, 0.62),
+    0 3px 6px rgba(0, 0, 0, 0.38);
+}
+
+.uno-sheen {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0.05) 45%, rgba(0, 0, 0, 0.15) 100%);
+}
+
+.gold-border-glow {
+  border: 1px solid rgba(212, 172, 13, 0.6);
+  box-shadow: 0 0 15px rgba(212, 172, 13, 0.2);
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+.rise {
+  animation: rise 180ms ease-out;
+}
+
+.safe-b {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+}

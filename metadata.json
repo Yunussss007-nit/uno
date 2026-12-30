@@ -1,0 +1,5 @@
+{
+  "name": "Tash & UNO: Royal Arena",
+  "description": "Tash & UNO Royal Arena — Classic card games and vibrant UNO with Google sign-in, daily rewards, live voice calls, and multiplayer chat.",
+  "requestFramePermissions": ["microphone"]
+}

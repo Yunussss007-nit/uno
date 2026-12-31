@@ -1,0 +1,4 @@
+[build]
+  # Nitro's "netlify" preset (vite.config.ts) writes static assets here and the
+  # server to .netlify/functions-internal, which Netlify picks up on its own.
+  publish = "dist"

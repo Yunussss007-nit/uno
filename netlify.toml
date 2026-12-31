@@ -1,0 +1,5 @@
+[build]
+  command = "bun run build"
+  # Nitro's `netlify` preset (see vite.config.ts) writes static files here and the
+  # server to .netlify/functions-internal. Overrides the dashboard's dist/client.
+  publish = "dist"
